@@ -40,7 +40,7 @@ export const translations = {
       stats: [
         { label: 'DEGREE', value: 'S.Kom. (iSTTS)' },
         { label: 'WORKFLOW', value: 'AI & Prompt Eng.' },
-        { label: 'CREDITS / GPA', value: '147 CR // 2.97' },
+        { label: 'CREDITS', value: '147 Credits' },
         { label: 'LANGUAGES', value: 'ID (Native) • EN (Pro)' },
       ],
       marqueeTop: [
@@ -290,7 +290,7 @@ export const translations = {
         institution: 'Institut Sains dan Teknologi Terpadu Surabaya (iSTTS)',
         location: 'Surabaya, Indonesia',
         graduation: 'November 2026',
-        details: '147 Credits Completed | GPA: 2.97 / 4.00',
+        details: '147 Credits Completed',
       },
       credlyBanner: {
         badge: 'OFFICIAL DIGITAL CREDENTIALS',
@@ -368,7 +368,7 @@ export const translations = {
       stats: [
         { label: 'GELAR', value: 'S.Kom. (iSTTS)' },
         { label: 'KEAHLIAN AI', value: 'Prompt & LLM Eng.' },
-        { label: 'SKS / IPK', value: '147 SKS // 2.97' },
+        { label: 'TOTAL SKS', value: '147 SKS Lulus' },
         { label: 'BAHASA', value: 'ID (Native) • EN (Pro)' },
       ],
       marqueeTop: [
@@ -618,7 +618,7 @@ export const translations = {
         institution: 'Institut Sains dan Teknologi Terpadu Surabaya (iSTTS)',
         location: 'Surabaya, Indonesia',
         graduation: 'November 2026',
-        details: '147 SKS Lulus | IPK: 2.97 / 4.00',
+        details: '147 SKS Lulus',
       },
       credlyBanner: {
         badge: 'KREDENSIAL DIGITAL RESMI',

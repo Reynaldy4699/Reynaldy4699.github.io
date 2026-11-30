@@ -61,7 +61,7 @@ function SectionKineticBg({ words }) {
 }
 
 export default function App() {
-  const [lang, setLang] = useState('id');
+  const [lang, setLang] = useState('en');
   const [theme, setTheme] = useState('dark');
   const [scrollPct, setScrollPct] = useState(38);
 
