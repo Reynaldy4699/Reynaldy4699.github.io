@@ -457,7 +457,7 @@ for cat_label, cat_items in skill_rows:
 cur_y = draw_section_header(cur_y, "EDUCATION")
 
 edu_inst = "Institut Sains dan Teknologi Terpadu Surabaya (iSTTS)"
-edu_date = "Graduated: Nov 2026 | 147 Credits"
+edu_date = "Graduated: Nov 2026"
 
 edu_base_y = cur_y + 9.2
 page.insert_text(

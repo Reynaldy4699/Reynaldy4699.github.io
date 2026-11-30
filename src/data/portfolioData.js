@@ -40,7 +40,7 @@ export const translations = {
       stats: [
         { label: 'DEGREE', value: 'S.Kom. (iSTTS)' },
         { label: 'WORKFLOW', value: 'AI & Prompt Eng.' },
-        { label: 'CREDITS', value: '147 Credits' },
+        { label: 'LOCATION', value: 'Surabaya, ID' },
         { label: 'LANGUAGES', value: 'ID (Native) • EN (Pro)' },
       ],
       marqueeTop: [
@@ -289,8 +289,8 @@ export const translations = {
         degree: 'Bachelor of Informatics / Sarjana Komputer (S.Kom.)',
         institution: 'Institut Sains dan Teknologi Terpadu Surabaya (iSTTS)',
         location: 'Surabaya, Indonesia',
-        graduation: 'November 2026',
-        details: '147 Credits Completed',
+        graduation: 'Graduated: November 2026',
+        details: '',
       },
       credlyBanner: {
         badge: 'OFFICIAL DIGITAL CREDENTIALS',
@@ -368,7 +368,7 @@ export const translations = {
       stats: [
         { label: 'GELAR', value: 'S.Kom. (iSTTS)' },
         { label: 'KEAHLIAN AI', value: 'Prompt & LLM Eng.' },
-        { label: 'TOTAL SKS', value: '147 SKS Lulus' },
+        { label: 'DOMISILI', value: 'Surabaya, ID' },
         { label: 'BAHASA', value: 'ID (Native) • EN (Pro)' },
       ],
       marqueeTop: [
@@ -617,8 +617,8 @@ export const translations = {
         degree: 'Sarjana Komputer (S.Kom.) – S1 Informatika',
         institution: 'Institut Sains dan Teknologi Terpadu Surabaya (iSTTS)',
         location: 'Surabaya, Indonesia',
-        graduation: 'November 2026',
-        details: '147 SKS Lulus',
+        graduation: 'Lulus: November 2026',
+        details: '',
       },
       credlyBanner: {
         badge: 'KREDENSIAL DIGITAL RESMI',

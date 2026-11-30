@@ -450,7 +450,9 @@ export default function App() {
                     {t.education.eduCard.location}
                   </span>
                   <span className="edu-meta-pill">{t.education.eduCard.graduation}</span>
-                  <span className="edu-meta-pill">{t.education.eduCard.details}</span>
+                  {t.education.eduCard.details && (
+                    <span className="edu-meta-pill">{t.education.eduCard.details}</span>
+                  )}
                 </div>
               </div>
 
