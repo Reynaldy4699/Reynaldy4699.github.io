@@ -442,9 +442,9 @@ body {
   overflow: hidden;
 }
 
-/* Subtle diagonal ZZZ decorative stripe in hero right panel */
+/* Subtle decorative watermark in hero right panel */
 .hero-info-column::after {
-  content: 'ZZZ // SYSTEM READY';
+  content: 'RK // SYSTEM READY';
   position: absolute;
   bottom: 12px;
   right: 18px;
