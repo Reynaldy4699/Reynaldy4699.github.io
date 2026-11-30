@@ -1,9 +1,9 @@
 # Reynard Kamadjaja, S.Kom. — Portfolio Website
 
-Website portofolio bergaya **Zenless Zone Zero (ZZZ) / Neo-Brutalist Kinetic UI** dengan tema warna **Hijau Mint & Biru Muda (Green & Light Blue)**, dibangun menggunakan **React + Vite**.
+Website portofolio Neo-Brutalist Kinetic UI** dengan tema warna Hijau Mint & Biru Muda (Green & Light Blue), dibangun menggunakan **React + Vite**.
 
 ## ✨ Fitur Utama
-- **Animasi Teks Bergerak Kiri & Kanan (ZZZ Style Marquee):** Teks raksasa di latar belakang dan pita ticker bergerak secara dinamis ke kiri dan kanan.
+- **Animasi Teks Bergerak Kiri & Kanan** Teks raksasa di latar belakang dan pita ticker bergerak secara dinamis ke kiri dan kanan.
 - **Bilingual Toggle (`ID ⇄ EN`):** Mendukung Bahasa Indonesia dan Bahasa Inggris secara instan di seluruh bagian halaman.
 - **Dark Mode & Light Mode Toggle (`DARK ⇄ LIGHT`):** Beralih antara mode gelap dan terang dengan tetap mempertahankan kontras neo-brutalist.
 - **Integrasi Credly Resmi:** Terhubung langsung ke [credly.com/users/rey-kamadjaya](https://www.credly.com/users/rey-kamadjaya).
